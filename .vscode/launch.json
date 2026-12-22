@@ -9,8 +9,10 @@
       "type": "debugpy",
       "request": "launch",
       "module": "flask",
+      "cwd": "${workspaceFolder}/backend",
+      "envFile": "${workspaceFolder}/.env",
       "env": {
-        "FLASK_APP": "services\\web\\infoscreen\\__init__.py",
+        "FLASK_APP": "infoscreen.app:create_app",
         "FLASK_DEBUG": "1"
       },
       "args": ["run", "--no-debugger", "--no-reload"],
